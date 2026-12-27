@@ -22,5 +22,5 @@ Thumbs.db
 *.log
 
 /backend/bin/
-config.bat
 node_modules
+config.bat
